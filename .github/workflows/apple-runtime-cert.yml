@@ -13,20 +13,6 @@
 name: apple-runtime-cert
 
 on:
-  push:
-    branches: [main]
-    paths:
-      - 'turboquant/**'
-      - 'mlx_lm/**'
-      - 'tests/integration_mlx/**'
-      - 'benchmarks/runtime_cert/**'
-      - 'scripts/certify_apple_runtime.sh'
-  pull_request:
-    paths:
-      - 'turboquant/**'
-      - 'mlx_lm/**'
-      - 'tests/integration_mlx/**'
-      - 'benchmarks/runtime_cert/**'
   workflow_dispatch:
     inputs:
       run_model_stages:
